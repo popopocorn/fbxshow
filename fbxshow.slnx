@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="fbxshow/fbxshow.vcxproj" Id="abe5c363-ca8f-4ead-841b-bc68e2dfb007" />
+</Solution>
